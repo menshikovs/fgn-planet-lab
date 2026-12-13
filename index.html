@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0d12">
+  <meta name="description" content="Explore three noise algorithms in one live procedural world. Change dimensions and see how each field behaves.">
+  <meta property="og:title" content="FGN Planet Lab">
+  <meta property="og:description" content="Three noise algorithms. One procedural world.">
+  <title>FGN Planet Lab</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <main>
+    <section class="explorer" aria-label="Interactive noise comparison">
+      <aside class="settings" aria-label="Comparison settings">
+        <button id="settings-toggle" type="button" aria-expanded="false" aria-controls="settings-panel">Settings</button>
+        <div class="settings-panel" id="settings-panel">
+          <div class="dimension-block">
+            <h2 class="control-heading">Input dimensions</h2>
+            <fieldset id="dimensions" class="segmented dimensions"><legend>Choose the number of dimensions</legend></fieldset>
+          </div>
+          <div id="controls" class="controls"></div>
+          <div class="settings-actions">
+            <button id="randomize-seed" class="quiet-button" type="button">Random seed</button>
+            <button id="reset" class="quiet-button" type="button">Reset settings</button>
+          </div>
+          <section aria-labelledby="fgn-model-title">
+            <h2 class="control-heading" id="fgn-model-title">FGN model</h2>
+            <p class="settings-hint" id="fgn-model-hint">Applies only to FGN.</p>
+            <div id="fgn-model-controls"></div>
+          </section>
+          <div id="world-evolution" hidden>
+            <div id="active-controls" class="controls"></div>
+          </div>
+          <div id="raw-controls" hidden>
+            <label class="slice-control" for="slice-position"><span>Slice position</span><output id="slice-value" for="slice-position">0.735</output>
+              <input id="slice-position" type="range" min="0" max="1" step="0.005" value="0.735">
+            </label>
+          </div>
+          <details id="more" class="settings-group" hidden>
+            <summary>More dimensions</summary>
+            <div id="extras" class="controls"></div>
+          </details>
+          <details id="planet-settings" class="settings-group">
+            <summary>Planet appearance</summary>
+            <div id="planet-controls" class="controls"></div>
+          </details>
+          <details id="technical-options" class="settings-group">
+            <summary>Technical options</summary>
+            <div id="advanced" class="controls"></div>
+          </details>
+        </div>
+      </aside>
+      <div class="comparison-area">
+        <div class="comparison-toolbar">
+          <div class="mode-controls">
+            <fieldset class="segmented" id="representation"><legend>What to view</legend>
+              <label><input type="radio" name="representation" value="planet" checked><span>Planet</span></label>
+              <label><input type="radio" name="representation" value="raw"><span>Raw noise</span></label>
+            </fieldset>
+          </div>
+          <button id="reset-camera" class="quiet-button" type="button">Reset view</button>
+        </div>
+        <div id="scene" class="scene" aria-busy="true"></div>
+        <div class="scene-foot">
+          <p id="status" role="status" aria-live="polite">Preparing the live comparison…</p>
+          <p id="legend">Drag to orbit · Scroll or pinch to zoom</p>
+        </div>
+        <progress id="scene-progress" max="1" value="0" aria-label="World update progress"></progress>
+      </div>
+    </section>
+
+    <section id="benchmarks" class="benchmark" aria-labelledby="benchmark-title">
+      <div class="section-head">
+        <div><h2 id="benchmark-title">Try the comparison on your device</h2><p>See how calculation time and field coverage change with dimension.</p></div>
+        <button id="bench-run" type="button">Run benchmarks</button>
+      </div>
+      <div class="bench-tools"><p id="bench-status" role="status">Benchmarks use repeated, matching samples and can take up to 150 seconds.</p>
+        <label><input type="checkbox" id="log" checked> Logarithmic time scale</label><a id="csv" hidden download="fgn-comparison.csv">Download full CSV</a></div>
+      <progress id="bench-progress" max="1" value="0" aria-label="Benchmark progress"></progress>
+      <div class="plots" id="plots"></div>
+      <p class="field-note">These timings describe this device and workload. A whole planet still takes longer when more points are sampled.</p>
+      <p class="technical-link"><a href="#technical-details">Technical details and full measurements</a></p>
+    </section>
+
+    <details id="how-it-works" class="explanation-section">
+      <summary>How it works</summary>
+      <div class="explanation-grid">
+        <article><h2>Perlin</h2><p>Uses gradients at the corners of a grid. The number of corners grows rapidly with dimensions.</p></article>
+        <article><h2>Simplex</h2><p>Uses nearby vertices. This particular version can lose coverage as dimensions increase.</p></article>
+        <article><h2>FGN</h2><p>Builds noise along individual dimensions instead of visiting every grid corner. It is not necessarily faster in 2D or 3D.</p></article>
+      </div>
+      <p class="field-note">Extra dimensions can represent time, temperature, humidity, or any other procedural control. They let a world change while its position in 3D space stays fixed.</p>
+    </details>
+
+    <details id="technical-details" class="technical-section">
+      <summary>Technical details</summary>
+      <div id="technical-content"></div>
+      <div id="bench-details"></div>
+      <p><a href="https://github.com/menshikovs/fgn-planet-lab/blob/main/docs/comparative-noise.md">Full comparison methodology</a> · <a href="https://doi.org/10.5281/zenodo.25058208">Research article</a> · <a href="https://github.com/menshikovs/factorized-noise">FGN source</a></p>
+    </details>
+  </main>
+  <noscript>FGN Planet Lab requires JavaScript, WebAssembly and Web Workers.</noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

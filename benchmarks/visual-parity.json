@@ -1,0 +1,77 @@
+{
+  "limit": 0.02,
+  "results": [
+    {
+      "name": "terra",
+      "width": 2560,
+      "height": 1440,
+      "rmse": 0.0000429286
+    },
+    {
+      "name": "cryos",
+      "width": 1920,
+      "height": 1080,
+      "rmse": 0
+    },
+    {
+      "name": "arida",
+      "width": 1920,
+      "height": 1080,
+      "rmse": 0
+    },
+    {
+      "name": "pelagia",
+      "width": 1920,
+      "height": 1080,
+      "rmse": 0.0000365371
+    },
+    {
+      "name": "viridia",
+      "width": 1920,
+      "height": 1080,
+      "rmse": 0
+    },
+    {
+      "name": "borealis",
+      "width": 1920,
+      "height": 1080,
+      "rmse": 0
+    },
+    {
+      "name": "vulcan",
+      "width": 1920,
+      "height": 1080,
+      "rmse": 0.0000413683
+    },
+    {
+      "name": "alien",
+      "width": 1920,
+      "height": 1080,
+      "rmse": 0.000105059
+    },
+    {
+      "name": "terra-frozen",
+      "width": 1920,
+      "height": 1080,
+      "rmse": 0.0000654729
+    },
+    {
+      "name": "terra-desert",
+      "width": 1920,
+      "height": 1080,
+      "rmse": 0.0000619067
+    },
+    {
+      "name": "terra-tropical",
+      "width": 1920,
+      "height": 1080,
+      "rmse": 0.0000639108
+    },
+    {
+      "name": "terra-survey",
+      "width": 1920,
+      "height": 1080,
+      "rmse": 0
+    }
+  ]
+}

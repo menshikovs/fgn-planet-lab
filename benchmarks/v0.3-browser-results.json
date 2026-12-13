@@ -1,0 +1,1373 @@
+{
+  "base": "/fgn-planet-lab/",
+  "browsers": {
+    "chromium": {
+      "version": "158.0.8127.109",
+      "rendered": true
+    },
+    "firefox": {
+      "rendered": false,
+      "error": "Playwright browser executable is missing."
+    },
+    "webkit": {
+      "rendered": false,
+      "error": "Playwright browser executable is missing."
+    }
+  },
+  "checks": [
+    "First visit explains three live algorithms, offers dimensions immediately, and renders within five seconds",
+    "820 historical FGN point cases, analytic gradients, twelve cache sequences, and R fixtures retain the 1e-12 tolerance",
+    "Planet cameras stay synchronized while orbiting and zooming",
+    "Dimensions reveal time, temperature and humidity only when active; controls change the field while base geography stays fixed",
+    "Higher-dimensional variation controls stay grouped and planet appearance settings are disclosed on demand",
+    "Rapid dimension changes reject stale worker results and leave every visible algorithm on the final selection",
+    "Raw slice diagnostics use the currently displayed samples and separately report exact zeros and geometric support",
+    "16D Planet labels mixed 3D terrain and 16D environmental timing; Simplex cloud sparsity, FGN variation, and the Perlin prior view are distinguished",
+    "Seed randomization visibly regenerates the world and Reset restores the default 3D planet",
+    "Shared links preserve exact unsigned seeds; mobile stacks all three algorithms without horizontal overflow",
+    "Three plain-language benchmark graphs, complete CSV, matching sample counts, cache accuracy through 512D and timing checks"
+  ],
+  "screenshots": [
+    "screenshots/v0.3/after/desktop-1440x1000.png",
+    "screenshots/v0.3/after/planet-3d-comparison.png",
+    "screenshots/v0.3/after/settings-desktop-default.png",
+    "screenshots/v0.3/after/settings-quaternion.png",
+    "screenshots/v0.3/after/settings-octonion-rank-one.png",
+    "screenshots/v0.3/after/planet-5d.png",
+    "screenshots/v0.3/after/planet-6d-environment-controls.png",
+    "screenshots/v0.3/after/planet-settings.png",
+    "screenshots/v0.3/after/planet-8d.png",
+    "screenshots/v0.3/after/raw-noise-settings.png",
+    "screenshots/v0.3/after/simplex-10d-sparse.png",
+    "screenshots/v0.3/after/settings-raw-noise.png",
+    "screenshots/v0.3/after/perlin-16d-workload-limit.png",
+    "screenshots/v0.3/after/planet-16d-layer-mix.png",
+    "screenshots/v0.3/after/settings-16d-coordinates.png",
+    "screenshots/v0.3/after/settings-desktop-all-expanded.png",
+    "screenshots/v0.3/after/mobile-390x844.png",
+    "screenshots/v0.3/after/settings-mobile-drawer.png",
+    "screenshots/v0.3/after/technical-details.png",
+    "screenshots/v0.3/after/benchmark-dimension-scaling.png",
+    "screenshots/v0.3/after/benchmark-coordinate-update.png",
+    "screenshots/v0.3/after/benchmark-section.png",
+    "screenshots/v0.3/after/benchmark-mobile.png"
+  ],
+  "liveTimingSamples": {
+    "3D planet": {
+      "perlin": {
+        "status": "Supported",
+        "dimension": 3,
+        "raw": false,
+        "noiseMs": 49.999999998603016,
+        "totalMs": 66.29999999981374,
+        "layerDimensions": {
+          "continental": 3,
+          "continent_detail": 3,
+          "mountain": 3,
+          "detail": 3,
+          "micro": 3,
+          "temperature": 3,
+          "humidity": 3,
+          "cloud": 3,
+          "cloud_detail": 3
+        },
+        "layerTimings": {
+          "continental": {
+            "dimension": 3,
+            "ms": 4.199999999254942,
+            "samples": 34664
+          },
+          "continent_detail": {
+            "dimension": 3,
+            "ms": 3.1000000000931323,
+            "samples": 25998
+          },
+          "mountain": {
+            "dimension": 3,
+            "ms": 7.699999999254942,
+            "samples": 43330
+          },
+          "detail": {
+            "dimension": 3,
+            "ms": 9.59999999916181,
+            "samples": 51996
+          },
+          "micro": {
+            "dimension": 3,
+            "ms": 5.7999999998137355,
+            "samples": 25998
+          },
+          "temperature": {
+            "dimension": 3,
+            "ms": 0.8000000002793968,
+            "samples": 8666
+          },
+          "humidity": {
+            "dimension": 3,
+            "ms": 0.8999999994412065,
+            "samples": 8666
+          },
+          "cloud": {
+            "dimension": 3,
+            "ms": 11.500000000931323,
+            "samples": 69328
+          },
+          "cloud_detail": {
+            "dimension": 3,
+            "ms": 6.400000000372529,
+            "samples": 34664
+          }
+        },
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 8.800000000279397,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": 16.30000000121072,
+        "workerDeliveryMs": 0.099853515625,
+        "meshTopologyMs": 3.6000000000931323,
+        "coverageProbeMs": 4.999999999068677,
+        "zeroFraction": 0,
+        "sampleCount": 8666
+      },
+      "simplex": {
+        "status": "Supported",
+        "dimension": 3,
+        "raw": false,
+        "noiseMs": 33.399999998975545,
+        "totalMs": 47.59999999962747,
+        "layerDimensions": {
+          "continental": 3,
+          "continent_detail": 3,
+          "mountain": 3,
+          "detail": 3,
+          "micro": 3,
+          "temperature": 3,
+          "humidity": 3,
+          "cloud": 3,
+          "cloud_detail": 3
+        },
+        "layerTimings": {
+          "continental": {
+            "dimension": 3,
+            "ms": 3.399999998975545,
+            "samples": 34664
+          },
+          "continent_detail": {
+            "dimension": 3,
+            "ms": 2.7999999998137355,
+            "samples": 25998
+          },
+          "mountain": {
+            "dimension": 3,
+            "ms": 4.7999999998137355,
+            "samples": 43330
+          },
+          "detail": {
+            "dimension": 3,
+            "ms": 5.600000000093132,
+            "samples": 51996
+          },
+          "micro": {
+            "dimension": 3,
+            "ms": 3.3999999994412065,
+            "samples": 25998
+          },
+          "temperature": {
+            "dimension": 3,
+            "ms": 0.8999999999068677,
+            "samples": 8666
+          },
+          "humidity": {
+            "dimension": 3,
+            "ms": 0.6999999997206032,
+            "samples": 8666
+          },
+          "cloud": {
+            "dimension": 3,
+            "ms": 7.6000000005587935,
+            "samples": 69328
+          },
+          "cloud_detail": {
+            "dimension": 3,
+            "ms": 4.200000000651926,
+            "samples": 34664
+          }
+        },
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 32.200000000186265,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": 14.200000000651926,
+        "workerDeliveryMs": 0.19970703125,
+        "meshTopologyMs": 3.6999999997206032,
+        "coverageProbeMs": 4.700000001117587,
+        "zeroFraction": 0,
+        "sampleCount": 8666
+      },
+      "fgn": {
+        "status": "Supported",
+        "dimension": 3,
+        "raw": false,
+        "noiseMs": 37.999999998137355,
+        "totalMs": 51.200000000651926,
+        "layerDimensions": {
+          "continental": 3,
+          "continent_detail": 3,
+          "mountain": 3,
+          "detail": 3,
+          "micro": 3,
+          "temperature": 3,
+          "humidity": 3,
+          "cloud": 3,
+          "cloud_detail": 3
+        },
+        "layerTimings": {
+          "continental": {
+            "dimension": 3,
+            "ms": 4,
+            "samples": 34664
+          },
+          "continent_detail": {
+            "dimension": 3,
+            "ms": 3.1000000000931323,
+            "samples": 25998
+          },
+          "mountain": {
+            "dimension": 3,
+            "ms": 5.599999999627471,
+            "samples": 43330
+          },
+          "detail": {
+            "dimension": 3,
+            "ms": 6.59999999916181,
+            "samples": 51996
+          },
+          "micro": {
+            "dimension": 3,
+            "ms": 3.5,
+            "samples": 25998
+          },
+          "temperature": {
+            "dimension": 3,
+            "ms": 0.9000000008381903,
+            "samples": 8666
+          },
+          "humidity": {
+            "dimension": 3,
+            "ms": 0.8999999999068677,
+            "samples": 8666
+          },
+          "cloud": {
+            "dimension": 3,
+            "ms": 8.499999999068677,
+            "samples": 69328
+          },
+          "cloud_detail": {
+            "dimension": 3,
+            "ms": 4.8999999994412065,
+            "samples": 34664
+          }
+        },
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 32.49999999953434,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": 13.200000002514571,
+        "workerDeliveryMs": 0.099853515625,
+        "meshTopologyMs": 3.6000000000931323,
+        "coverageProbeMs": 5.399999999906868,
+        "zeroFraction": 0,
+        "sampleCount": 8666
+      }
+    },
+    "5D planet": {
+      "perlin": {
+        "status": "Supported",
+        "dimension": 5,
+        "raw": false,
+        "noiseMs": 319.4999999990687,
+        "totalMs": 342.60000000009313,
+        "layerDimensions": {
+          "continental": 3,
+          "continent_detail": 3,
+          "mountain": 3,
+          "detail": 3,
+          "micro": 3,
+          "temperature": 5,
+          "humidity": 5,
+          "cloud": 5,
+          "cloud_detail": 5
+        },
+        "layerTimings": {
+          "continental": {
+            "dimension": 3,
+            "ms": 9.399999998975545,
+            "samples": 34664
+          },
+          "continent_detail": {
+            "dimension": 3,
+            "ms": 6.300000000279397,
+            "samples": 25998
+          },
+          "mountain": {
+            "dimension": 3,
+            "ms": 16.40000000037253,
+            "samples": 43330
+          },
+          "detail": {
+            "dimension": 3,
+            "ms": 23.399999999906868,
+            "samples": 51996
+          },
+          "micro": {
+            "dimension": 3,
+            "ms": 9.700000000651926,
+            "samples": 25998
+          },
+          "temperature": {
+            "dimension": 5,
+            "ms": 12.099999999627471,
+            "samples": 8666
+          },
+          "humidity": {
+            "dimension": 5,
+            "ms": 14.899999999441206,
+            "samples": 8666
+          },
+          "cloud": {
+            "dimension": 5,
+            "ms": 149.8000000002794,
+            "samples": 69328
+          },
+          "cloud_detail": {
+            "dimension": 5,
+            "ms": 77.49999999953434,
+            "samples": 34664
+          }
+        },
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 21.899999999906868,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": 23.100000001024455,
+        "workerDeliveryMs": 0,
+        "meshTopologyMs": 0,
+        "coverageProbeMs": 13.799999999813735,
+        "zeroFraction": 0,
+        "sampleCount": 8666
+      },
+      "simplex": {
+        "status": "Supported",
+        "dimension": 5,
+        "raw": false,
+        "noiseMs": 63.69999999832362,
+        "totalMs": 85.79999999981374,
+        "layerDimensions": {
+          "continental": 3,
+          "continent_detail": 3,
+          "mountain": 3,
+          "detail": 3,
+          "micro": 3,
+          "temperature": 5,
+          "humidity": 5,
+          "cloud": 5,
+          "cloud_detail": 5
+        },
+        "layerTimings": {
+          "continental": {
+            "dimension": 3,
+            "ms": 3.8999999994412065,
+            "samples": 34664
+          },
+          "continent_detail": {
+            "dimension": 3,
+            "ms": 2.6000000000931323,
+            "samples": 25998
+          },
+          "mountain": {
+            "dimension": 3,
+            "ms": 6.599999999627471,
+            "samples": 43330
+          },
+          "detail": {
+            "dimension": 3,
+            "ms": 8.199999999254942,
+            "samples": 51996
+          },
+          "micro": {
+            "dimension": 3,
+            "ms": 4.299999999348074,
+            "samples": 25998
+          },
+          "temperature": {
+            "dimension": 5,
+            "ms": 2.1000000000931323,
+            "samples": 8666
+          },
+          "humidity": {
+            "dimension": 5,
+            "ms": 2.400000000372529,
+            "samples": 8666
+          },
+          "cloud": {
+            "dimension": 5,
+            "ms": 21.40000000130385,
+            "samples": 69328
+          },
+          "cloud_detail": {
+            "dimension": 5,
+            "ms": 12.19999999878928,
+            "samples": 34664
+          }
+        },
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 88.89999999990687,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": 22.100000001490116,
+        "workerDeliveryMs": 0.199951171875,
+        "meshTopologyMs": 0,
+        "coverageProbeMs": 7.700000000651926,
+        "zeroFraction": 0,
+        "sampleCount": 8666
+      },
+      "fgn": {
+        "status": "Supported",
+        "dimension": 5,
+        "raw": false,
+        "noiseMs": 77.89999999897555,
+        "totalMs": 95.19999999925494,
+        "layerDimensions": {
+          "continental": 3,
+          "continent_detail": 3,
+          "mountain": 3,
+          "detail": 3,
+          "micro": 3,
+          "temperature": 5,
+          "humidity": 5,
+          "cloud": 5,
+          "cloud_detail": 5
+        },
+        "layerTimings": {
+          "continental": {
+            "dimension": 3,
+            "ms": 5.5,
+            "samples": 34664
+          },
+          "continent_detail": {
+            "dimension": 3,
+            "ms": 3.900000000372529,
+            "samples": 25998
+          },
+          "mountain": {
+            "dimension": 3,
+            "ms": 8.799999999348074,
+            "samples": 43330
+          },
+          "detail": {
+            "dimension": 3,
+            "ms": 10.899999999906868,
+            "samples": 51996
+          },
+          "micro": {
+            "dimension": 3,
+            "ms": 5.000000000465661,
+            "samples": 25998
+          },
+          "temperature": {
+            "dimension": 5,
+            "ms": 2.0000000004656613,
+            "samples": 8666
+          },
+          "humidity": {
+            "dimension": 5,
+            "ms": 1.9999999995343387,
+            "samples": 8666
+          },
+          "cloud": {
+            "dimension": 5,
+            "ms": 25.899999999441206,
+            "samples": 69328
+          },
+          "cloud_detail": {
+            "dimension": 5,
+            "ms": 13.899999999441206,
+            "samples": 34664
+          }
+        },
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 79.1000000005588,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": 17.300000000279397,
+        "workerDeliveryMs": 1.199951171875,
+        "meshTopologyMs": 0,
+        "coverageProbeMs": 6.7000000001862645,
+        "zeroFraction": 0,
+        "sampleCount": 8666
+      }
+    },
+    "8D planet": {
+      "perlin": {
+        "status": "Supported",
+        "dimension": 8,
+        "raw": false,
+        "noiseMs": 1809.000000001397,
+        "totalMs": 1825.4999999995343,
+        "layerDimensions": {
+          "continental": 3,
+          "continent_detail": 3,
+          "mountain": 3,
+          "detail": 3,
+          "micro": 3,
+          "temperature": 8,
+          "humidity": 8,
+          "cloud": 8,
+          "cloud_detail": 8
+        },
+        "layerTimings": {
+          "continental": {
+            "dimension": 3,
+            "ms": 3.9000000013038516,
+            "samples": 18824
+          },
+          "continent_detail": {
+            "dimension": 3,
+            "ms": 3.699999999254942,
+            "samples": 14118
+          },
+          "mountain": {
+            "dimension": 3,
+            "ms": 6.8999999994412065,
+            "samples": 23530
+          },
+          "detail": {
+            "dimension": 3,
+            "ms": 9.800000000279397,
+            "samples": 28236
+          },
+          "micro": {
+            "dimension": 3,
+            "ms": 8.700000000186265,
+            "samples": 14118
+          },
+          "temperature": {
+            "dimension": 8,
+            "ms": 105.40000000037253,
+            "samples": 4706
+          },
+          "humidity": {
+            "dimension": 8,
+            "ms": 110.70000000018626,
+            "samples": 4706
+          },
+          "cloud": {
+            "dimension": 8,
+            "ms": 1030.3000000012107,
+            "samples": 37648
+          },
+          "cloud_detail": {
+            "dimension": 8,
+            "ms": 529.5999999991618,
+            "samples": 18824
+          }
+        },
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 47,
+        "progressDispatchExcludedMs": 0.900000000372529,
+        "pipelineOutsideNoiseAndCalibrationMs": 16.499999998137355,
+        "workerDeliveryMs": 0.699951171875,
+        "meshTopologyMs": 3.8999999999068677,
+        "coverageProbeMs": 93.50000000046566,
+        "zeroFraction": 0,
+        "sampleCount": 4706
+      },
+      "simplex": {
+        "status": "Supported",
+        "dimension": 8,
+        "raw": false,
+        "noiseMs": 39.299999999813735,
+        "totalMs": 52.89999999990687,
+        "layerDimensions": {
+          "continental": 3,
+          "continent_detail": 3,
+          "mountain": 3,
+          "detail": 3,
+          "micro": 3,
+          "temperature": 8,
+          "humidity": 8,
+          "cloud": 8,
+          "cloud_detail": 8
+        },
+        "layerTimings": {
+          "continental": {
+            "dimension": 3,
+            "ms": 2.8000000002793968,
+            "samples": 18824
+          },
+          "continent_detail": {
+            "dimension": 3,
+            "ms": 2.0999999991618097,
+            "samples": 14118
+          },
+          "mountain": {
+            "dimension": 3,
+            "ms": 3.8000000002793968,
+            "samples": 23530
+          },
+          "detail": {
+            "dimension": 3,
+            "ms": 4.399999999906868,
+            "samples": 28236
+          },
+          "micro": {
+            "dimension": 3,
+            "ms": 2.8000000002793968,
+            "samples": 14118
+          },
+          "temperature": {
+            "dimension": 8,
+            "ms": 1.6999999997206032,
+            "samples": 4706
+          },
+          "humidity": {
+            "dimension": 8,
+            "ms": 1.6999999997206032,
+            "samples": 4706
+          },
+          "cloud": {
+            "dimension": 8,
+            "ms": 13.200000000651926,
+            "samples": 37648
+          },
+          "cloud_detail": {
+            "dimension": 8,
+            "ms": 6.7999999998137355,
+            "samples": 18824
+          }
+        },
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 44.60000000009313,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": 13.600000000093132,
+        "workerDeliveryMs": 0,
+        "meshTopologyMs": 3.6999999997206032,
+        "coverageProbeMs": 4.7999999998137355,
+        "zeroFraction": 0.08159796005099873,
+        "sampleCount": 4706
+      },
+      "fgn": {
+        "status": "Supported",
+        "dimension": 8,
+        "raw": false,
+        "noiseMs": 48.10000000335276,
+        "totalMs": 58.39999999990687,
+        "layerDimensions": {
+          "continental": 3,
+          "continent_detail": 3,
+          "mountain": 3,
+          "detail": 3,
+          "micro": 3,
+          "temperature": 8,
+          "humidity": 8,
+          "cloud": 8,
+          "cloud_detail": 8
+        },
+        "layerTimings": {
+          "continental": {
+            "dimension": 3,
+            "ms": 3.3999999999068677,
+            "samples": 18824
+          },
+          "continent_detail": {
+            "dimension": 3,
+            "ms": 2.099999999627471,
+            "samples": 14118
+          },
+          "mountain": {
+            "dimension": 3,
+            "ms": 3.900000000372529,
+            "samples": 23530
+          },
+          "detail": {
+            "dimension": 3,
+            "ms": 6.2999999998137355,
+            "samples": 28236
+          },
+          "micro": {
+            "dimension": 3,
+            "ms": 2.6000000000931323,
+            "samples": 14118
+          },
+          "temperature": {
+            "dimension": 8,
+            "ms": 1.4000000008381903,
+            "samples": 4706
+          },
+          "humidity": {
+            "dimension": 8,
+            "ms": 1.7000000006519258,
+            "samples": 4706
+          },
+          "cloud": {
+            "dimension": 8,
+            "ms": 17.70000000204891,
+            "samples": 37648
+          },
+          "cloud_detail": {
+            "dimension": 8,
+            "ms": 9,
+            "samples": 18824
+          }
+        },
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 44.50000000046566,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": 10.299999996554106,
+        "workerDeliveryMs": 0.199951171875,
+        "meshTopologyMs": 1.5,
+        "coverageProbeMs": 5.7999999998137355,
+        "zeroFraction": 0,
+        "sampleCount": 4706
+      }
+    },
+    "10D raw slice": {
+      "perlin": {
+        "status": "Supported",
+        "dimension": 10,
+        "raw": true,
+        "noiseMs": 1213.7999999988824,
+        "totalMs": 1216.6999999983236,
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 855.3000000016764,
+        "progressDispatchExcludedMs": 1.599999999627471,
+        "pipelineOutsideNoiseAndCalibrationMs": 2.8999999994412065,
+        "workerDeliveryMs": 0.099853515625,
+        "meshTopologyMs": 0,
+        "coverageProbeMs": 0,
+        "zeroFraction": 0,
+        "sampleCount": 9216
+      },
+      "simplex": {
+        "status": "Supported",
+        "dimension": 10,
+        "raw": true,
+        "noiseMs": 4.100000001024455,
+        "totalMs": 5.699999999720603,
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 216.40000000037253,
+        "progressDispatchExcludedMs": 0.19999999972060323,
+        "pipelineOutsideNoiseAndCalibrationMs": 1.5999999986961484,
+        "workerDeliveryMs": 0.099853515625,
+        "meshTopologyMs": 0,
+        "coverageProbeMs": 0,
+        "zeroFraction": 0.4954427083333333,
+        "sampleCount": 9216
+      },
+      "fgn": {
+        "status": "Supported",
+        "dimension": 10,
+        "raw": true,
+        "noiseMs": 6.1000000005587935,
+        "totalMs": 7.600000001024455,
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 222.5999999991618,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": 1.5000000004656613,
+        "workerDeliveryMs": 0.099853515625,
+        "meshTopologyMs": 0,
+        "coverageProbeMs": 0,
+        "zeroFraction": 0,
+        "sampleCount": 9216
+      }
+    },
+    "16D raw slice": {
+      "perlin": {
+        "status": "Computational limit reached",
+        "raw": false,
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 0,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": null,
+        "workerDeliveryMs": 1.599853515625
+      },
+      "simplex": {
+        "status": "Degenerate field detected",
+        "dimension": 16,
+        "raw": true,
+        "noiseMs": 4.099999999627471,
+        "totalMs": 5.699999999720603,
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 118.00000000046566,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": 1.6000000000931323,
+        "workerDeliveryMs": 0.099853515625,
+        "meshTopologyMs": 0,
+        "coverageProbeMs": 0,
+        "zeroFraction": 1,
+        "sampleCount": 9216
+      },
+      "fgn": {
+        "status": "Supported",
+        "dimension": 16,
+        "raw": true,
+        "noiseMs": 6.2000000001862645,
+        "totalMs": 7.599999999627471,
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 207.90000000037253,
+        "progressDispatchExcludedMs": 0.09999999962747097,
+        "pipelineOutsideNoiseAndCalibrationMs": 1.3999999994412065,
+        "workerDeliveryMs": 0.099853515625,
+        "meshTopologyMs": 0,
+        "coverageProbeMs": 0,
+        "zeroFraction": 0,
+        "sampleCount": 9216
+      }
+    },
+    "16D planet": {
+      "perlin": {
+        "status": "Computational limit reached",
+        "raw": false,
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 0,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": null,
+        "workerDeliveryMs": 1
+      },
+      "simplex": {
+        "status": "Degenerate field detected",
+        "dimension": 16,
+        "raw": false,
+        "noiseMs": 87.8999999994412,
+        "totalMs": 104.99999999953434,
+        "layerDimensions": {
+          "continental": 3,
+          "continent_detail": 3,
+          "mountain": 3,
+          "detail": 3,
+          "micro": 3,
+          "temperature": 16,
+          "humidity": 16,
+          "cloud": 16,
+          "cloud_detail": 16
+        },
+        "layerTimings": {
+          "continental": {
+            "dimension": 3,
+            "ms": 4.500000000465661,
+            "samples": 34664
+          },
+          "continent_detail": {
+            "dimension": 3,
+            "ms": 4.099999999627471,
+            "samples": 25998
+          },
+          "mountain": {
+            "dimension": 3,
+            "ms": 6.899999998975545,
+            "samples": 43330
+          },
+          "detail": {
+            "dimension": 3,
+            "ms": 8.100000001024455,
+            "samples": 51996
+          },
+          "micro": {
+            "dimension": 3,
+            "ms": 4.199999999720603,
+            "samples": 25998
+          },
+          "temperature": {
+            "dimension": 16,
+            "ms": 4.199999999720603,
+            "samples": 8666
+          },
+          "humidity": {
+            "dimension": 16,
+            "ms": 4.399999999906868,
+            "samples": 8666
+          },
+          "cloud": {
+            "dimension": 16,
+            "ms": 33.6999999997206,
+            "samples": 69328
+          },
+          "cloud_detail": {
+            "dimension": 16,
+            "ms": 17.800000000279397,
+            "samples": 34664
+          }
+        },
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 25.100000000558794,
+        "progressDispatchExcludedMs": 0,
+        "pipelineOutsideNoiseAndCalibrationMs": 17.100000000093132,
+        "workerDeliveryMs": 0.099853515625,
+        "meshTopologyMs": 0,
+        "coverageProbeMs": 7.600000000093132,
+        "zeroFraction": 0.9890376182783291,
+        "sampleCount": 8666
+      },
+      "fgn": {
+        "status": "Supported",
+        "dimension": 16,
+        "raw": false,
+        "noiseMs": 160.9000000017695,
+        "totalMs": 180.00000000046566,
+        "layerDimensions": {
+          "continental": 3,
+          "continent_detail": 3,
+          "mountain": 3,
+          "detail": 3,
+          "micro": 3,
+          "temperature": 16,
+          "humidity": 16,
+          "cloud": 16,
+          "cloud_detail": 16
+        },
+        "layerTimings": {
+          "continental": {
+            "dimension": 3,
+            "ms": 4.40000000083819,
+            "samples": 34664
+          },
+          "continent_detail": {
+            "dimension": 3,
+            "ms": 3.0000000004656613,
+            "samples": 25998
+          },
+          "mountain": {
+            "dimension": 3,
+            "ms": 8.800000000279397,
+            "samples": 43330
+          },
+          "detail": {
+            "dimension": 3,
+            "ms": 12.200000000651926,
+            "samples": 51996
+          },
+          "micro": {
+            "dimension": 3,
+            "ms": 6.399999998975545,
+            "samples": 25998
+          },
+          "temperature": {
+            "dimension": 16,
+            "ms": 7.5,
+            "samples": 8666
+          },
+          "humidity": {
+            "dimension": 16,
+            "ms": 7.1000000005587935,
+            "samples": 8666
+          },
+          "cloud": {
+            "dimension": 16,
+            "ms": 73.5,
+            "samples": 69328
+          },
+          "cloud_detail": {
+            "dimension": 16,
+            "ms": 38,
+            "samples": 34664
+          }
+        },
+        "normalizationMs": 0,
+        "cooperativeYieldExcludedMs": 51,
+        "progressDispatchExcludedMs": 0.19999999972060323,
+        "pipelineOutsideNoiseAndCalibrationMs": 19.09999999869615,
+        "workerDeliveryMs": 0.199951171875,
+        "meshTopologyMs": 0,
+        "coverageProbeMs": 16.799999999348074,
+        "zeroFraction": 0,
+        "sampleCount": 8666
+      }
+    }
+  },
+  "verification": {
+    "checks": 160692,
+    "byModel": {
+      "scalar": {
+        "cases": 329,
+        "valueBits": 329,
+        "gradientBits": 6241,
+        "maxValueError": 0,
+        "maxGradientError": 0
+      },
+      "quaternion": {
+        "cases": 329,
+        "valueBits": 177,
+        "gradientBits": 1115,
+        "maxValueError": 8.881784197001252e-16,
+        "maxGradientError": 5.773159728050814e-15
+      },
+      "octonion": {
+        "cases": 162,
+        "valueBits": 162,
+        "gradientBits": 3108,
+        "maxValueError": 0,
+        "maxGradientError": 0
+      }
+    },
+    "values": 820,
+    "cacheSequences": 12,
+    "maximumValueError": 8.881784197001252e-16,
+    "maximumGradientError": 5.773159728050814e-15,
+    "maximumCacheError": 3.3306690738754696e-16,
+    "maximumRParityError": 6.394884621840902e-14,
+    "maximumCoordinateError": 0,
+    "byPreset": {
+      "Terra": 2.1316282072803006e-14,
+      "Cryos": 1.4210854715202004e-14,
+      "Arida": 3.552713678800501e-15,
+      "Pelagia": 6.394884621840902e-14,
+      "Viridia": 5.551115123125783e-16,
+      "Borealis": 2.842170943040401e-14,
+      "Vulcan": 3.552713678800501e-15,
+      "Alien": 4.973799150320701e-14,
+      "Terra frozen": 2.1316282072803006e-14,
+      "Terra desert": 2.1316282072803006e-14,
+      "Terra tropical": 2.1316282072803006e-14,
+      "Terra survey": 2.1316282072803006e-14
+    }
+  },
+  "planetLayerAudit8D": {
+    "perlin": {
+      "dimension": 8,
+      "terrainDim": 3,
+      "layerDimensions": {
+        "continental": 3,
+        "continent_detail": 3,
+        "mountain": 3,
+        "detail": 3,
+        "micro": 3,
+        "temperature": 8,
+        "humidity": 8,
+        "cloud": 8,
+        "cloud_detail": 8
+      },
+      "layerTimings": {
+        "continental": {
+          "dimension": 3,
+          "ms": 3.9000000013038516,
+          "samples": 18824
+        },
+        "continent_detail": {
+          "dimension": 3,
+          "ms": 3.699999999254942,
+          "samples": 14118
+        },
+        "mountain": {
+          "dimension": 3,
+          "ms": 6.8999999994412065,
+          "samples": 23530
+        },
+        "detail": {
+          "dimension": 3,
+          "ms": 9.800000000279397,
+          "samples": 28236
+        },
+        "micro": {
+          "dimension": 3,
+          "ms": 8.700000000186265,
+          "samples": 14118
+        },
+        "temperature": {
+          "dimension": 8,
+          "ms": 105.40000000037253,
+          "samples": 4706
+        },
+        "humidity": {
+          "dimension": 8,
+          "ms": 110.70000000018626,
+          "samples": 4706
+        },
+        "cloud": {
+          "dimension": 8,
+          "ms": 1030.3000000012107,
+          "samples": 37648
+        },
+        "cloud_detail": {
+          "dimension": 8,
+          "ms": 529.5999999991618,
+          "samples": 18824
+        }
+      },
+      "noiseLabel": "Noise computation · 3D + 8D layers",
+      "noiseMs": 1809.000000001397,
+      "evaluations": 164710
+    },
+    "simplex": {
+      "dimension": 8,
+      "terrainDim": 3,
+      "layerDimensions": {
+        "continental": 3,
+        "continent_detail": 3,
+        "mountain": 3,
+        "detail": 3,
+        "micro": 3,
+        "temperature": 8,
+        "humidity": 8,
+        "cloud": 8,
+        "cloud_detail": 8
+      },
+      "layerTimings": {
+        "continental": {
+          "dimension": 3,
+          "ms": 2.8000000002793968,
+          "samples": 18824
+        },
+        "continent_detail": {
+          "dimension": 3,
+          "ms": 2.0999999991618097,
+          "samples": 14118
+        },
+        "mountain": {
+          "dimension": 3,
+          "ms": 3.8000000002793968,
+          "samples": 23530
+        },
+        "detail": {
+          "dimension": 3,
+          "ms": 4.399999999906868,
+          "samples": 28236
+        },
+        "micro": {
+          "dimension": 3,
+          "ms": 2.8000000002793968,
+          "samples": 14118
+        },
+        "temperature": {
+          "dimension": 8,
+          "ms": 1.6999999997206032,
+          "samples": 4706
+        },
+        "humidity": {
+          "dimension": 8,
+          "ms": 1.6999999997206032,
+          "samples": 4706
+        },
+        "cloud": {
+          "dimension": 8,
+          "ms": 13.200000000651926,
+          "samples": 37648
+        },
+        "cloud_detail": {
+          "dimension": 8,
+          "ms": 6.7999999998137355,
+          "samples": 18824
+        }
+      },
+      "noiseLabel": "Noise computation · 3D + 8D layers",
+      "noiseMs": 39.299999999813735,
+      "evaluations": 164710
+    },
+    "fgn": {
+      "dimension": 8,
+      "terrainDim": 3,
+      "layerDimensions": {
+        "continental": 3,
+        "continent_detail": 3,
+        "mountain": 3,
+        "detail": 3,
+        "micro": 3,
+        "temperature": 8,
+        "humidity": 8,
+        "cloud": 8,
+        "cloud_detail": 8
+      },
+      "layerTimings": {
+        "continental": {
+          "dimension": 3,
+          "ms": 3.3999999999068677,
+          "samples": 18824
+        },
+        "continent_detail": {
+          "dimension": 3,
+          "ms": 2.099999999627471,
+          "samples": 14118
+        },
+        "mountain": {
+          "dimension": 3,
+          "ms": 3.900000000372529,
+          "samples": 23530
+        },
+        "detail": {
+          "dimension": 3,
+          "ms": 6.2999999998137355,
+          "samples": 28236
+        },
+        "micro": {
+          "dimension": 3,
+          "ms": 2.6000000000931323,
+          "samples": 14118
+        },
+        "temperature": {
+          "dimension": 8,
+          "ms": 1.4000000008381903,
+          "samples": 4706
+        },
+        "humidity": {
+          "dimension": 8,
+          "ms": 1.7000000006519258,
+          "samples": 4706
+        },
+        "cloud": {
+          "dimension": 8,
+          "ms": 17.70000000204891,
+          "samples": 37648
+        },
+        "cloud_detail": {
+          "dimension": 8,
+          "ms": 9,
+          "samples": 18824
+        }
+      },
+      "noiseLabel": "Noise computation · 3D + 8D layers",
+      "noiseMs": 48.10000000335276,
+      "evaluations": 164710
+    }
+  },
+  "planetLayerAudit16D": {
+    "perlin": {
+      "status": "Computational limit reached",
+      "noiseLabel": "Noise computation · not run",
+      "note": "No current field was generated, so zero-valued samples are unavailable.",
+      "zeroLabel": "Zero-valued cloud-noise samples"
+    },
+    "simplex": {
+      "status": "Degenerate field detected",
+      "dimension": 16,
+      "terrainDim": 3,
+      "layerDimensions": {
+        "continental": 3,
+        "continent_detail": 3,
+        "mountain": 3,
+        "detail": 3,
+        "micro": 3,
+        "temperature": 16,
+        "humidity": 16,
+        "cloud": 16,
+        "cloud_detail": 16
+      },
+      "layerTimings": {
+        "continental": {
+          "dimension": 3,
+          "ms": 4.500000000465661,
+          "samples": 34664
+        },
+        "continent_detail": {
+          "dimension": 3,
+          "ms": 4.099999999627471,
+          "samples": 25998
+        },
+        "mountain": {
+          "dimension": 3,
+          "ms": 6.899999998975545,
+          "samples": 43330
+        },
+        "detail": {
+          "dimension": 3,
+          "ms": 8.100000001024455,
+          "samples": 51996
+        },
+        "micro": {
+          "dimension": 3,
+          "ms": 4.199999999720603,
+          "samples": 25998
+        },
+        "temperature": {
+          "dimension": 16,
+          "ms": 4.199999999720603,
+          "samples": 8666
+        },
+        "humidity": {
+          "dimension": 16,
+          "ms": 4.399999999906868,
+          "samples": 8666
+        },
+        "cloud": {
+          "dimension": 16,
+          "ms": 33.6999999997206,
+          "samples": 69328
+        },
+        "cloud_detail": {
+          "dimension": 16,
+          "ms": 17.800000000279397,
+          "samples": 34664
+        }
+      },
+      "noiseLabel": "Noise computation · 3D + 16D layers",
+      "note": "Base terrain remains visible because its base geography uses 3D noise. The 16D cloud noise is losing variation (99% exact-zero samples). Zero share is a sparsity indicator, not an overall quality score.",
+      "zeroLabel": "Zero-valued cloud-noise samples",
+      "zero": 0.9890376182783291
+    },
+    "fgn": {
+      "status": "Supported",
+      "dimension": 16,
+      "terrainDim": 3,
+      "layerDimensions": {
+        "continental": 3,
+        "continent_detail": 3,
+        "mountain": 3,
+        "detail": 3,
+        "micro": 3,
+        "temperature": 16,
+        "humidity": 16,
+        "cloud": 16,
+        "cloud_detail": 16
+      },
+      "layerTimings": {
+        "continental": {
+          "dimension": 3,
+          "ms": 4.40000000083819,
+          "samples": 34664
+        },
+        "continent_detail": {
+          "dimension": 3,
+          "ms": 3.0000000004656613,
+          "samples": 25998
+        },
+        "mountain": {
+          "dimension": 3,
+          "ms": 8.800000000279397,
+          "samples": 43330
+        },
+        "detail": {
+          "dimension": 3,
+          "ms": 12.200000000651926,
+          "samples": 51996
+        },
+        "micro": {
+          "dimension": 3,
+          "ms": 6.399999998975545,
+          "samples": 25998
+        },
+        "temperature": {
+          "dimension": 16,
+          "ms": 7.5,
+          "samples": 8666
+        },
+        "humidity": {
+          "dimension": 16,
+          "ms": 7.1000000005587935,
+          "samples": 8666
+        },
+        "cloud": {
+          "dimension": 16,
+          "ms": 73.5,
+          "samples": 69328
+        },
+        "cloud_detail": {
+          "dimension": 16,
+          "ms": 38,
+          "samples": 34664
+        }
+      },
+      "noiseLabel": "Noise computation · 3D + 16D layers",
+      "note": "The 16D cloud field retains variation over the 3D base geography.",
+      "zeroLabel": "Zero-valued cloud-noise samples",
+      "zero": 0
+    }
+  },
+  "benchmark": {
+    "rows": 340,
+    "measured": 330,
+    "seed": "18446744073709551615"
+  },
+  "firstReadyMs": 986.5656000000001
+}

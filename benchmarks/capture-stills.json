@@ -1,0 +1,98 @@
+[
+  {
+    "file": "screenshots\\terra.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 5295.70000000007,
+    "meshMs": 33.800000000046566,
+    "captureMs": 5700.4843
+  },
+  {
+    "file": "screenshots\\cryos.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 17060.199999999953,
+    "meshMs": 35,
+    "captureMs": 17292.7702
+  },
+  {
+    "file": "screenshots\\arida.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 5941.399999999907,
+    "meshMs": 57.89999999990687,
+    "captureMs": 6181.209900000002
+  },
+  {
+    "file": "screenshots\\pelagia.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 5972.699999999953,
+    "meshMs": 41.300000000046566,
+    "captureMs": 6228.339800000002
+  },
+  {
+    "file": "screenshots\\viridia.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 5861.399999999907,
+    "meshMs": 29.0999999998603,
+    "captureMs": 6069.4374000000025
+  },
+  {
+    "file": "screenshots\\borealis.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 16394.300000000047,
+    "meshMs": 29.4000000001397,
+    "captureMs": 16582.8113
+  },
+  {
+    "file": "screenshots\\vulcan.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 4794.399999999907,
+    "meshMs": 25.5999999998603,
+    "captureMs": 4961.562399999995
+  },
+  {
+    "file": "screenshots\\alien.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 6559.5,
+    "meshMs": 25.699999999953434,
+    "captureMs": 6758.233100000012
+  },
+  {
+    "file": "screenshots\\terra-frozen.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 3518.7000000001863,
+    "meshMs": 13.600000000093132,
+    "captureMs": 3664.5831000000035
+  },
+  {
+    "file": "screenshots\\terra-desert.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2907.8000000000466,
+    "meshMs": 13.300000000046566,
+    "captureMs": 3049.314400000003
+  },
+  {
+    "file": "screenshots\\terra-tropical.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2900.5,
+    "meshMs": 13,
+    "captureMs": 3054.9549000000115
+  },
+  {
+    "file": "screenshots\\terra-survey.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2862.4000000001397,
+    "meshMs": 13.099999999860302,
+    "captureMs": 3001.9563000000053
+  }
+]

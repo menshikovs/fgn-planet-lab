@@ -1,0 +1,83 @@
+{
+  "base": "/fgn-planet-lab/",
+  "browsers": {
+    "chromium": {
+      "version": "158.0.8127.109",
+      "rendered": true
+    },
+    "firefox": {
+      "version": "146.0.1",
+      "rendered": true,
+      "raw": true
+    },
+    "webkit": {
+      "version": "26.0",
+      "rendered": true,
+      "raw": true
+    }
+  },
+  "checks": [
+    "Default three genuine WASM algorithms share a 3D mesh, scene and topology",
+    "Original golden values, analytical gradients, caches and R-reference fixtures",
+    "Camera rotation and zoom synchronize and survive single-view algorithm switching",
+    "5D and 6D enable the correct coordinates and humidity retains geography in all three worlds",
+    "8D uses a shared reduced-resolution mesh across single and comparison modes",
+    "High-dimensional work is bounded and sparse Simplex is visibly flagged",
+    "Rapid requests cancel, raw slices share sample counts, and amplitude normalization matches on/off values",
+    "Share settings retain exact u64 seeds; mobile defaults to one tap-switchable viewport",
+    "Both live benchmark graphs, comparable precision and samples, cache agreement through 512D and raw CSV"
+  ],
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "verification": {
+    "checks": 160692,
+    "byModel": {
+      "scalar": {
+        "cases": 329,
+        "valueBits": 329,
+        "gradientBits": 6241,
+        "maxValueError": 0,
+        "maxGradientError": 0
+      },
+      "quaternion": {
+        "cases": 329,
+        "valueBits": 177,
+        "gradientBits": 1115,
+        "maxValueError": 8.881784197001252e-16,
+        "maxGradientError": 5.773159728050814e-15
+      },
+      "octonion": {
+        "cases": 162,
+        "valueBits": 162,
+        "gradientBits": 3108,
+        "maxValueError": 0,
+        "maxGradientError": 0
+      }
+    },
+    "values": 820,
+    "cacheSequences": 12,
+    "maximumValueError": 8.881784197001252e-16,
+    "maximumGradientError": 5.773159728050814e-15,
+    "maximumCacheError": 3.3306690738754696e-16,
+    "maximumRParityError": 6.394884621840902e-14,
+    "maximumCoordinateError": 0,
+    "byPreset": {
+      "Terra": 2.1316282072803006e-14,
+      "Cryos": 1.4210854715202004e-14,
+      "Arida": 3.552713678800501e-15,
+      "Pelagia": 6.394884621840902e-14,
+      "Viridia": 5.551115123125783e-16,
+      "Borealis": 2.842170943040401e-14,
+      "Vulcan": 3.552713678800501e-15,
+      "Alien": 4.973799150320701e-14,
+      "Terra frozen": 2.1316282072803006e-14,
+      "Terra desert": 2.1316282072803006e-14,
+      "Terra tropical": 2.1316282072803006e-14,
+      "Terra survey": 2.1316282072803006e-14
+    }
+  },
+  "benchmark": {
+    "rows": 472,
+    "measured": 462,
+    "seed": "18446744073709551615"
+  }
+}

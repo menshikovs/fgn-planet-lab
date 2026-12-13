@@ -1,0 +1,19 @@
+[package]
+name = "fgn-web-wasm"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+factorized-noise = { version = "=0.1.0", default-features = false }
+wasm-bindgen = "=0.2.108"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

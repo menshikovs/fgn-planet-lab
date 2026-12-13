@@ -1,0 +1,1634 @@
+[
+  {
+    "file": "screenshots\\terra.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2915.7999999998137,
+    "meshMs": 18.699999999254942,
+    "captureMs": 3154.9189999999994
+  },
+  {
+    "file": "screenshots\\cryos.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 8578.199999999255,
+    "meshMs": 18.299999999813735,
+    "captureMs": 8712.1636
+  },
+  {
+    "file": "screenshots\\arida.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2809,
+    "meshMs": 28.09999999962747,
+    "captureMs": 2946.309299999999
+  },
+  {
+    "file": "screenshots\\pelagia.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2833.9000000003725,
+    "meshMs": 19.200000000186265,
+    "captureMs": 2977.2399000000005
+  },
+  {
+    "file": "screenshots\\viridia.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2808.899999999441,
+    "meshMs": 14.5,
+    "captureMs": 2957.004399999998
+  },
+  {
+    "file": "screenshots\\borealis.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 8761.399999999441,
+    "meshMs": 12.700000000186265,
+    "captureMs": 8889.3636
+  },
+  {
+    "file": "screenshots\\vulcan.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2440.2999999998137,
+    "meshMs": 12.899999999441206,
+    "captureMs": 2560.8211999999985
+  },
+  {
+    "file": "screenshots\\alien.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 3368.300000000745,
+    "meshMs": 13,
+    "captureMs": 3503.5589000000036
+  },
+  {
+    "file": "screenshots\\terra-frozen.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2793.5999999996275,
+    "meshMs": 12.700000000186265,
+    "captureMs": 2920.8989999999976
+  },
+  {
+    "file": "screenshots\\terra-desert.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2796.199999999255,
+    "meshMs": 12.5,
+    "captureMs": 2918.6096999999936
+  },
+  {
+    "file": "screenshots\\terra-tropical.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2785.2999999998137,
+    "meshMs": 12.800000000745058,
+    "captureMs": 2928.148399999998
+  },
+  {
+    "file": "screenshots\\terra-survey.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 75266,
+    "samplingMs": 2788.7999999998137,
+    "meshMs": 12.700000000186265,
+    "captureMs": 2927.0095999999976
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\000.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 234.90000000037253,
+    "meshMs": 3.1000000005587935,
+    "captureMs": 301.02530000000115
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\001.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 234.29999999981374,
+    "meshMs": 2,
+    "captureMs": 296.84180000000197
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\002.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.3999999994412,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 294.0702999999994
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\003.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 299.33570000000327
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\004.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.59999999962747,
+    "meshMs": 2.5,
+    "captureMs": 293.8004000000001
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\005.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.09999999962747,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 296.3286999999982
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\006.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.90000000037253,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 299.5699999999997
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\007.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 234.5,
+    "meshMs": 2.099999999627471,
+    "captureMs": 296.40819999999803
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\008.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.5,
+    "meshMs": 2.099999999627471,
+    "captureMs": 293.15750000000116
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\009.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.79999999981374,
+    "meshMs": 2.099999999627471,
+    "captureMs": 297.90639999999985
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\010.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 236.09999999962747,
+    "meshMs": 1.900000000372529,
+    "captureMs": 297.3596000000034
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\011.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230.79999999981374,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 295.0532999999996
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\012.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 241.79999999981374,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 301.68760000000475
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\013.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 239.79999999981374,
+    "meshMs": 1.900000000372529,
+    "captureMs": 302.30790000000707
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\014.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 228.70000000018626,
+    "meshMs": 2.2999999998137355,
+    "captureMs": 290.2904999999955
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\015.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 232.09999999962747,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 294.4134999999951
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\016.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 240,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 300.5239999999976
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\017.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 235.09999999962747,
+    "meshMs": 2.400000000372529,
+    "captureMs": 297.0917000000045
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\018.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.40000000037253,
+    "meshMs": 2.300000000745058,
+    "captureMs": 297.20969999999943
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\019.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.20000000018626,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 298.3637999999992
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\020.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.70000000018626,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 299.3439999999973
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\021.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230.29999999981374,
+    "meshMs": 2,
+    "captureMs": 290.54709999999614
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\022.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.59999999962747,
+    "meshMs": 2.099999999627471,
+    "captureMs": 292.5665000000008
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\023.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 239.70000000018626,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 300.004399999998
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\024.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.40000000037253,
+    "meshMs": 2.3999999994412065,
+    "captureMs": 291.7768999999971
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\025.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.5,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 292.9366999999984
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\026.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 242,
+    "meshMs": 1.900000000372529,
+    "captureMs": 302.36040000000503
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\027.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.79999999981374,
+    "meshMs": 2,
+    "captureMs": 301.5040999999983
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\028.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 229.79999999981374,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 291.82190000000264
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\029.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.90000000037253,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 298.832699999999
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\030.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 241,
+    "meshMs": 1.6000000005587935,
+    "captureMs": 300.7422000000006
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\031.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.79999999981374,
+    "meshMs": 1.800000000745058,
+    "captureMs": 292.66300000000047
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\032.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 232.3999999994412,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 291.26640000000043
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\033.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 240.29999999981374,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 301.4843000000037
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\034.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 232.70000000018626,
+    "meshMs": 2.099999999627471,
+    "captureMs": 293.2785999999978
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\035.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 232.20000000018626,
+    "meshMs": 1.900000000372529,
+    "captureMs": 291.6863999999987
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\036.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.5,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 297.8437999999951
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\037.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 235.70000000018626,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 299.10020000000077
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\038.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230.8999999994412,
+    "meshMs": 2.099999999627471,
+    "captureMs": 291.7546000000002
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\039.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 235.59999999962747,
+    "meshMs": 2.099999999627471,
+    "captureMs": 297.18040000000474
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\040.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 240.29999999981374,
+    "meshMs": 2.099999999627471,
+    "captureMs": 302.2169000000067
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\041.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230.1000000005588,
+    "meshMs": 1.699999999254942,
+    "captureMs": 291.9325000000026
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\042.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.29999999981374,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 295.7560999999987
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\043.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 240.70000000018626,
+    "meshMs": 2.099999999627471,
+    "captureMs": 303.09850000000006
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\044.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 235.29999999981374,
+    "meshMs": 2.400000000372529,
+    "captureMs": 299.5639999999985
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\045.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.5,
+    "meshMs": 2,
+    "captureMs": 294.01549999999406
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\046.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.29999999981374,
+    "meshMs": 2.099999999627471,
+    "captureMs": 300.54159999999683
+  },
+  {
+    "file": ".tooling\\frames\\terra-orbit\\047.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.90000000037253,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 299.3623000000007
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\000.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 235.59999999962747,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 297.9804000000004
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\001.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230.3999999994412,
+    "meshMs": 2.1000000005587935,
+    "captureMs": 292.09889999999723
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\002.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.90000000037253,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 300.82859999999346
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\003.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.80000000074506,
+    "meshMs": 1.900000000372529,
+    "captureMs": 299.5506999999925
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\004.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 229.29999999981374,
+    "meshMs": 2,
+    "captureMs": 292.45909999999276
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\005.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.09999999962747,
+    "meshMs": 1.699999999254942,
+    "captureMs": 293.0774999999994
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\006.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 240.90000000037253,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 300.998700000011
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\007.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230.40000000037253,
+    "meshMs": 1.900000000372529,
+    "captureMs": 292.16010000000824
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\008.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230,
+    "meshMs": 1.900000000372529,
+    "captureMs": 289.80459999998857
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\009.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 242.20000000018626,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 303.64629999999306
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\010.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.20000000018626,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 299.08319999999367
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\011.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.6000000005588,
+    "meshMs": 2.400000000372529,
+    "captureMs": 292.93009999999776
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\012.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.79999999981374,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 299.6261999999988
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\013.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 240.70000000018626,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 301.4386999999988
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\014.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 232.90000000037253,
+    "meshMs": 2.5,
+    "captureMs": 295.08000000000175
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\015.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 296.2286000000022
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\016.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 239.40000000037253,
+    "meshMs": 2.099999999627471,
+    "captureMs": 300.05590000000666
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\017.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.79999999981374,
+    "meshMs": 1.900000000372529,
+    "captureMs": 295.9064999999973
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\018.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 244.09999999962747,
+    "meshMs": 2.599999999627471,
+    "captureMs": 305.93880000000354
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\019.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.70000000018626,
+    "meshMs": 2.099999999627471,
+    "captureMs": 299.0679000000091
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\020.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.90000000037253,
+    "meshMs": 2.2999999998137355,
+    "captureMs": 304.59859999999753
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\021.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 292.00569999999425
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\022.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.09999999962747,
+    "meshMs": 2,
+    "captureMs": 295.71259999999893
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\023.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.59999999962747,
+    "meshMs": 2,
+    "captureMs": 298.1516999999876
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\024.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.5,
+    "meshMs": 2.300000000745058,
+    "captureMs": 294.59060000001045
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\025.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.5,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 294.2359999999899
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\026.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.79999999981374,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 301.50930000000517
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\027.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 234.59999999962747,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 294.8295999999973
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\028.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.70000000018626,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 294.5593999999983
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\029.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.79999999981374,
+    "meshMs": 1.900000000372529,
+    "captureMs": 297.7013999999908
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\030.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.8999999994412,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 299.34649999999965
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\031.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 229.6000000005588,
+    "meshMs": 2.2999999998137355,
+    "captureMs": 289.9737000000023
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\032.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 236.59999999962747,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 296.54670000000624
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\033.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 240,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 299.6785999999993
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\034.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.29999999981374,
+    "meshMs": 2.199999999254942,
+    "captureMs": 291.29869999999937
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\035.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.79999999981374,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 295.8122000000003
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\036.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 298.7271000000037
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\037.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 234.5,
+    "meshMs": 2,
+    "captureMs": 295.2699999999895
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\038.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 234.70000000018626,
+    "meshMs": 2.099999999627471,
+    "captureMs": 297.5313999999926
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\039.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 235.79999999981374,
+    "meshMs": 1.900000000372529,
+    "captureMs": 296.95990000000165
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\040.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.29999999981374,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 302.406799999997
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\041.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 232.59999999962747,
+    "meshMs": 2.1000000005587935,
+    "captureMs": 295.521900000007
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\042.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 234.3999999994412,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 294.1982999999891
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\043.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 239.8999999994412,
+    "meshMs": 1.800000000745058,
+    "captureMs": 300.308400000009
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\044.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.1000000005588,
+    "meshMs": 2.2999999998137355,
+    "captureMs": 291.84550000001036
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\045.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230.3999999994412,
+    "meshMs": 2,
+    "captureMs": 290.76890000001004
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\046.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 239.29999999981374,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 299.32279999999446
+  },
+  {
+    "file": ".tooling\\frames\\seasonal-cycle\\047.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.40000000037253,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 298.8292999999976
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\000.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 239.09999999962747,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 304.5520000000106
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\001.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 252.40000000037253,
+    "meshMs": 2.099999999627471,
+    "captureMs": 314.2697000000044
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\002.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 232.29999999981374,
+    "meshMs": 2,
+    "captureMs": 295.713499999998
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\003.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.59999999962747,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 294.9528999999893
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\004.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 239.70000000018626,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 300.7606999999989
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\005.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.8999999994412,
+    "meshMs": 2.099999999627471,
+    "captureMs": 293.43640000000596
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\006.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 235,
+    "meshMs": 2.1000000005587935,
+    "captureMs": 298.20930000000226
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\007.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 240.09999999962747,
+    "meshMs": 1.900000000372529,
+    "captureMs": 301.2661999999982
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\008.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 234.5,
+    "meshMs": 2.300000000745058,
+    "captureMs": 295.2301000000007
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\009.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.40000000037253,
+    "meshMs": 2,
+    "captureMs": 294.44439999999304
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\010.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 235.90000000037253,
+    "meshMs": 1.900000000372529,
+    "captureMs": 298.0515999999916
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\011.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 239.70000000018626,
+    "meshMs": 2,
+    "captureMs": 300.53220000000147
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\012.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.79999999981374,
+    "meshMs": 2,
+    "captureMs": 297.82459999999264
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\013.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.6000000005588,
+    "meshMs": 2.1000000005587935,
+    "captureMs": 299.83370000000286
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\014.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 299.3292999999976
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\015.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.5,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 296.35280000000785
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\016.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.20000000018626,
+    "meshMs": 1.900000000372529,
+    "captureMs": 297.22960000000603
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\017.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 240.79999999981374,
+    "meshMs": 2,
+    "captureMs": 303.8246999999974
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\018.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 234.79999999981374,
+    "meshMs": 2.7000000001862645,
+    "captureMs": 297.53989999998885
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\019.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230.40000000037253,
+    "meshMs": 2.1000000005587935,
+    "captureMs": 290.4817000000039
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\020.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 234.80000000074506,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 292.57570000000123
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\021.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.09999999962747,
+    "meshMs": 1.900000000372529,
+    "captureMs": 297.3121000000101
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\022.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.5,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 293.90969999998924
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\023.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233,
+    "meshMs": 2.2999999998137355,
+    "captureMs": 296.9491999999882
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\024.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.20000000018626,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 300.74009999999544
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\025.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 232,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 292.6432999999961
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\026.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230.8999999994412,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 292.9155000000028
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\027.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.40000000037253,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 299.18240000000515
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\028.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.70000000018626,
+    "meshMs": 2.2999999998137355,
+    "captureMs": 299.6740000000136
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\029.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230.29999999981374,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 291.54430000000866
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\030.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 236.40000000037253,
+    "meshMs": 1.699999999254942,
+    "captureMs": 295.10199999999895
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\031.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 238.70000000018626,
+    "meshMs": 2,
+    "captureMs": 296.8978999999963
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\032.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 233.5,
+    "meshMs": 2,
+    "captureMs": 293.8243000000075
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\033.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 232.6000000005588,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 291.0182999999961
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\034.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 239.90000000037253,
+    "meshMs": 1.800000000745058,
+    "captureMs": 301.1811000000016
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\035.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 236.90000000037253,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 296.35989999999583
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\036.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 231.09999999962747,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 289.4163000000117
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\037.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 235.40000000037253,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 295.0599000000075
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\038.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 239.90000000037253,
+    "meshMs": 2.099999999627471,
+    "captureMs": 300.1438999999955
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\039.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 232.59999999962747,
+    "meshMs": 1.900000000372529,
+    "captureMs": 292.90929999999935
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\040.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 245.5,
+    "meshMs": 1.900000000372529,
+    "captureMs": 307.35029999999097
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\041.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 236.20000000018626,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 299.6588999999949
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\042.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 232.69999999925494,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 295.93279999999504
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\043.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 230.40000000037253,
+    "meshMs": 2.400000000372529,
+    "captureMs": 293.94980000000214
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\044.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 239.59999999962747,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 300.51380000000063
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\045.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 236.6000000005588,
+    "meshMs": 2,
+    "captureMs": 298.5844999999972
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\046.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 234.8999999994412,
+    "meshMs": 2.1000000005587935,
+    "captureMs": 298.9728000000032
+  },
+  {
+    "file": ".tooling\\frames\\temperate-to-frozen\\047.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 237.09999999962747,
+    "meshMs": 2.099999999627471,
+    "captureMs": 299.26119999999355
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\000.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 281,
+    "meshMs": 2.199999999254942,
+    "captureMs": 343.1843999999983
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\001.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 286.5,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 349.3680000000022
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\002.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 288.59999999962747,
+    "meshMs": 1.8999999994412065,
+    "captureMs": 352.4177000000054
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\003.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 282.40000000037253,
+    "meshMs": 2,
+    "captureMs": 345.17179999999644
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\004.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 287.5,
+    "meshMs": 1.900000000372529,
+    "captureMs": 350.2039000000077
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\005.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 288.1000000005588,
+    "meshMs": 2.2999999998137355,
+    "captureMs": 356.05770000000484
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\006.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 281.79999999981374,
+    "meshMs": 1.900000000372529,
+    "captureMs": 345.13730000000214
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\007.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 288.59999999962747,
+    "meshMs": 1.599999999627471,
+    "captureMs": 349.80800000000454
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\008.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 284.1000000005588,
+    "meshMs": 2.2999999998137355,
+    "captureMs": 347.6457000000082
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\009.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 279.20000000018626,
+    "meshMs": 1.7999999998137355,
+    "captureMs": 341.5957999999955
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\010.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 293.09999999962747,
+    "meshMs": 2.2000000001862645,
+    "captureMs": 356.2743000000046
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\011.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 282.5,
+    "meshMs": 1.699999999254942,
+    "captureMs": 347.1762000000017
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\012.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 280.90000000037253,
+    "meshMs": 2,
+    "captureMs": 343.6149000000005
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\013.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 289.79999999981374,
+    "meshMs": 2.400000000372529,
+    "captureMs": 352.5963000000047
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\014.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 281.5,
+    "meshMs": 2.1000000005587935,
+    "captureMs": 342.85920000000624
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\015.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 285.6000000005588,
+    "meshMs": 2,
+    "captureMs": 347.85319999999774
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\016.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 293.79999999981374,
+    "meshMs": 2,
+    "captureMs": 354.64259999999194
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\017.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 308,
+    "meshMs": 2.599999999627471,
+    "captureMs": 371.06930000000284
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\018.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 312,
+    "meshMs": 1.900000000372529,
+    "captureMs": 382.05149999998685
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\019.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 300.6000000005588,
+    "meshMs": 1.7000000001862645,
+    "captureMs": 364.6793000000034
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\020.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 299.29999999981374,
+    "meshMs": 4.2000000001862645,
+    "captureMs": 400.67669999999634
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\021.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 583.2999999998137,
+    "meshMs": 3.900000000372529,
+    "captureMs": 678.2085999999981
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\022.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 583.7000000001863,
+    "meshMs": 3.8999999994412065,
+    "captureMs": 672.9704000000056
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\023.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 584.7000000001863,
+    "meshMs": 3.7999999998137355,
+    "captureMs": 674.9572999999946
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\024.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 591.8999999994412,
+    "meshMs": 3.5,
+    "captureMs": 677.8420000000042
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\025.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 581.7999999998137,
+    "meshMs": 4.099999999627471,
+    "captureMs": 680.5524000000005
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\026.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 594.2000000001863,
+    "meshMs": 3.6000000005587935,
+    "captureMs": 681.9749000000011
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\027.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 579.6999999992549,
+    "meshMs": 3.7000000001862645,
+    "captureMs": 663.528999999995
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\028.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 603.5999999996275,
+    "meshMs": 3.800000000745058,
+    "captureMs": 687.4063000000024
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\029.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 595.2000000001863,
+    "meshMs": 3.7000000001862645,
+    "captureMs": 681.7662999999884
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\030.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 620,
+    "meshMs": 4.2000000001862645,
+    "captureMs": 723.6033000000025
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\031.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 597.2999999998137,
+    "meshMs": 3.7000000001862645,
+    "captureMs": 695.9731999999931
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\032.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 594,
+    "meshMs": 3.400000000372529,
+    "captureMs": 686.9321000000054
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\033.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 575.4000000003725,
+    "meshMs": 4,
+    "captureMs": 665.600299999991
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\034.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 596.5,
+    "meshMs": 4,
+    "captureMs": 687.2108000000007
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\035.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 591.7000000001863,
+    "meshMs": 3.400000000372529,
+    "captureMs": 683.0792999999976
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\036.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 588.0999999996275,
+    "meshMs": 3.8999999994412065,
+    "captureMs": 674.860400000005
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\037.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 584.9000000003725,
+    "meshMs": 3.5,
+    "captureMs": 671.0973999999987
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\038.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 581.2999999998137,
+    "meshMs": 3.5,
+    "captureMs": 671.1943000000028
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\039.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 584,
+    "meshMs": 3.8999999994412065,
+    "captureMs": 676.6435999999958
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\040.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 576.2000000001863,
+    "meshMs": 3.7000000001862645,
+    "captureMs": 660.9644000000117
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\041.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 600.7000000001863,
+    "meshMs": 3.7000000001862645,
+    "captureMs": 691.4170000000013
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\042.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 583.5,
+    "meshMs": 3.800000000745058,
+    "captureMs": 671.4159999999974
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\043.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 592.3000000007451,
+    "meshMs": 3.7999999998137355,
+    "captureMs": 682.4488999999885
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\044.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 584.4000000003725,
+    "meshMs": 3.599999999627471,
+    "captureMs": 673.1233000000066
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\045.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 588.7999999998137,
+    "meshMs": 3.599999999627471,
+    "captureMs": 682.4913000000088
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\046.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 579.8999999994412,
+    "meshMs": 3.6000000005587935,
+    "captureMs": 671.6621999999916
+  },
+  {
+    "file": ".tooling\\frames\\atmospheric-evolution\\047.png",
+    "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vertices": 9602,
+    "samplingMs": 594.8000000007451,
+    "meshMs": 3.5,
+    "captureMs": 684.4936999999918
+  }
+]

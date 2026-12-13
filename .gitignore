@@ -1,0 +1,13 @@
+node_modules/
+.tooling/
+.serena/
+dist/
+rust/fgn-wasm/target/
+*.log
+benchmarks/*test-log.txt
+docs/reddit-announcement.md
+recordings/
+.env
+.env.*
+Thumbs.db
+.DS_Store

@@ -1,0 +1,219 @@
+{
+  "urlBase": "/fgn-planet-lab/",
+  "browsers": {
+    "chromium": {
+      "available": true,
+      "version": "158.0.8127.109",
+      "rendered": true,
+      "firstPaint": 649.5,
+      "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A78B) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "info": {
+        "grid": 80,
+        "vertices": 38402,
+        "triangles": 76800,
+        "sea": 0.055,
+        "model": "scalar",
+        "rank": 4,
+        "dimension": 10,
+        "terrainDim": 5,
+        "octaves": 5,
+        "coverage": 51.55012937626139,
+        "ms": 1453.4000000000233,
+        "bytes": 3225732,
+        "meshMiB": 2.05084228515625,
+        "cacheMiB": 3.56329345703125,
+        "wasmMiB": 1.25,
+        "latency": 1646.5,
+        "delivery": 12.60009765625
+      },
+      "compression": [
+        [
+          "http://127.0.0.1:60871/fgn-planet-lab/assets/index-BGCSHUHg.js",
+          140488
+        ],
+        [
+          "http://127.0.0.1:60871/fgn-planet-lab/assets/index-D7wiHePr.css",
+          2997
+        ],
+        [
+          "http://127.0.0.1:60871/fgn-planet-lab/assets/lab.worker-CsPmL673.js",
+          11756
+        ],
+        [
+          "http://127.0.0.1:60871/fgn-planet-lab/assets/lab.worker-CsPmL673.js",
+          11756
+        ]
+      ],
+      "assetBytes": 262496,
+      "fps": [
+        82.4488248673234,
+        96.95030120481914,
+        96.65497962664685,
+        97.58408337280909
+      ],
+      "final": {
+        "grid": 80,
+        "vertices": 38402,
+        "triangles": 76800,
+        "sea": 0.055,
+        "model": "scalar",
+        "rank": 4,
+        "dimension": 10,
+        "terrainDim": 5,
+        "octaves": 5,
+        "coverage": 51.55012937626139,
+        "ms": 3040.6999999999534,
+        "bytes": 3225732,
+        "meshMiB": 2.05084228515625,
+        "cacheMiB": 4.7352294921875,
+        "wasmMiB": 1.5,
+        "latency": 3478.4000000000233,
+        "delivery": 23.600341796875
+      }
+    },
+    "firefox": {
+      "available": true,
+      "version": "146.0.1",
+      "rendered": true,
+      "firstPaint": 1122,
+      "device": "ANGLE (Intel, Intel(R) HD Graphics Direct3D11 vs_5_0 ps_5_0), or similar",
+      "info": {
+        "grid": 80,
+        "vertices": 38402,
+        "triangles": 76800,
+        "sea": 0.055,
+        "model": "scalar",
+        "rank": 4,
+        "dimension": 10,
+        "terrainDim": 5,
+        "octaves": 5,
+        "coverage": 51.55012937626139,
+        "ms": 11233,
+        "bytes": 3225732,
+        "meshMiB": 2.05084228515625,
+        "cacheMiB": 3.56329345703125,
+        "wasmMiB": 1.25,
+        "latency": 12115,
+        "delivery": 14
+      },
+      "compression": [
+        [
+          "http://127.0.0.1:60871/fgn-planet-lab/assets/index-BGCSHUHg.js",
+          140488
+        ],
+        [
+          "http://127.0.0.1:60871/fgn-planet-lab/assets/index-D7wiHePr.css",
+          2997
+        ],
+        [
+          "http://127.0.0.1:60871/fgn-planet-lab/assets/lab.worker-CsPmL673.js",
+          11756
+        ],
+        [
+          "http://127.0.0.1:60871/fgn-planet-lab/assets/lab.worker-CsPmL673.js",
+          11756
+        ]
+      ],
+      "assetBytes": 262496,
+      "smoke": "Climate update and biome diagnostic passed"
+    },
+    "webkit": {
+      "available": true,
+      "version": "26.0",
+      "rendered": true,
+      "firstPaint": 386,
+      "device": "Apple GPU",
+      "info": {
+        "grid": 80,
+        "vertices": 38402,
+        "triangles": 76800,
+        "sea": 0.055,
+        "model": "scalar",
+        "rank": 4,
+        "dimension": 10,
+        "terrainDim": 5,
+        "octaves": 5,
+        "coverage": 51.55012937626139,
+        "ms": 1612.0000000000002,
+        "bytes": 3225732,
+        "meshMiB": 2.05084228515625,
+        "cacheMiB": 3.56329345703125,
+        "wasmMiB": 1.25,
+        "latency": 1852.0000000000002,
+        "delivery": 32.000244140625
+      },
+      "compression": [
+        [
+          "http://127.0.0.1:60871/fgn-planet-lab/assets/index-BGCSHUHg.js",
+          140488
+        ],
+        [
+          "http://127.0.0.1:60871/fgn-planet-lab/assets/index-D7wiHePr.css",
+          2997
+        ],
+        [
+          "http://127.0.0.1:60871/fgn-planet-lab/assets/lab.worker-CsPmL673.js",
+          11756
+        ]
+      ],
+      "assetBytes": 250740,
+      "smoke": "Climate update and biome diagnostic passed"
+    }
+  },
+  "notes": [],
+  "verification": {
+    "checks": 160692,
+    "byModel": {
+      "scalar": {
+        "cases": 329,
+        "valueBits": 329,
+        "gradientBits": 6241,
+        "maxValueError": 0,
+        "maxGradientError": 0
+      },
+      "quaternion": {
+        "cases": 329,
+        "valueBits": 177,
+        "gradientBits": 1115,
+        "maxValueError": 8.881784197001252e-16,
+        "maxGradientError": 5.773159728050814e-15
+      },
+      "octonion": {
+        "cases": 162,
+        "valueBits": 162,
+        "gradientBits": 3108,
+        "maxValueError": 0,
+        "maxGradientError": 0
+      }
+    },
+    "values": 820,
+    "cacheSequences": 12,
+    "maximumValueError": 8.881784197001252e-16,
+    "maximumGradientError": 5.773159728050814e-15,
+    "maximumCacheError": 3.3306690738754696e-16,
+    "maximumRParityError": 6.394884621840902e-14,
+    "maximumCoordinateError": 0,
+    "byPreset": {
+      "Terra": 2.1316282072803006e-14,
+      "Cryos": 1.4210854715202004e-14,
+      "Arida": 3.552713678800501e-15,
+      "Pelagia": 6.394884621840902e-14,
+      "Viridia": 5.551115123125783e-16,
+      "Borealis": 2.842170943040401e-14,
+      "Vulcan": 3.552713678800501e-15,
+      "Alien": 4.973799150320701e-14,
+      "Terra frozen": 2.1316282072803006e-14,
+      "Terra desert": 2.1316282072803006e-14,
+      "Terra tropical": 2.1316282072803006e-14,
+      "Terra survey": 2.1316282072803006e-14
+    }
+  },
+  "benchmark": {
+    "workerMs": 6077.199999999953,
+    "wasmMiB": 5.1875,
+    "roundtrip": 6079.900000000023,
+    "rows": 252,
+    "retainedBytes512": 3594240
+  },
+  "sceneChecks": 13
+}
